@@ -196,11 +196,8 @@ footer > a:last-child { color: #898b84; font-size: 10px; }
 .modal-close { position: absolute; top: 17px; right: 20px; font-size: 26px; font-weight: 300; }
 .wechat-card > p { color: #71736d; font: 8px var(--font-geist-mono), monospace; letter-spacing: .12em; }
 .wechat-card h2 { margin: 26px 0 22px; font-size: 37px; letter-spacing: -.05em; }
-.qr-placeholder { aspect-ratio: 1; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; border: 14px solid #fff; background: repeating-conic-gradient(#171914 0 25%, #f8f8f2 0 50%) 50% / 22px 22px; position: relative; }
-.qr-placeholder::before { content: ""; position: absolute; inset: 26%; background: #f8f8f2; border: 8px solid #171914; }
-.qr-placeholder span, .qr-placeholder small { z-index: 1; background: #f8f8f2; padding: 5px 9px; }
-.qr-placeholder span { font-weight: 700; font-size: 13px; }
-.qr-placeholder small { color: #6b6d65; font-size: 9px; }
+.qr-image-wrap { aspect-ratio: 1; width: 100%; overflow: hidden; background: #fff; border: 12px solid #fff; }
+.qr-image-wrap img { display: block; width: 135%; max-width: none; height: auto; transform: translate(-12.9%, -23.8%); }
 .wechat-detail { display: flex; justify-content: space-between; padding: 15px 0; border-bottom: 1px solid #cacbc4; font-size: 12px; }
 .wechat-detail span { color: #75776f; }
 .wechat-detail strong { font-weight: 600; }
